@@ -1,0 +1,22 @@
+# ---- Build output (generated, never commit) ----
+bin/
+obj/
+Content/bin/
+Content/obj/
+*.xnb
+
+# ---- IDE / editor ----
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+
+# ---- OS ----
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- Local publish output ----
+publish/
+*.log
